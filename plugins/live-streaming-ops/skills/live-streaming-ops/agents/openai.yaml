@@ -1,0 +1,8 @@
+interface:
+  display_name: "直播运营作战手册"
+  short_description: "直播脚本、话术、数据复盘、互动策略与冷启动起号全流程"
+  brand_color: "#E4572E"
+  default_prompt: "Use $live-streaming-ops to plan a livestream: write the script and talk tracks, design interaction, and set up a metrics review."
+
+policy:
+  allow_implicit_invocation: true
