@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 环境与密钥
+.env
+.env.*
+*.pem
+credentials.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时
+*.log
+*.tmp
+*.bak
+*~
+~$*
+
+# 本地覆盖
+theme_local.py
+*.local.json
+
+# 嵌套 git 备份
+.git-nested-backup/
