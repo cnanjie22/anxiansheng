@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="anxiansheng 开源技能集">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4703A"/>
+      <stop offset="52%" stop-color="#E4572E"/>
+      <stop offset="100%" stop-color="#AF3418"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#sheen)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="6"/>
+
+  <!-- 技能包：三层堆叠卡片 -->
+  <g transform="translate(246 244)">
+    <!-- 后层卡 -->
+    <rect x="-88" y="-62" width="196" height="164" rx="28" fill="#FFFFFF" fill-opacity="0.34"/>
+    <!-- 中层卡 -->
+    <rect x="-116" y="-31" width="196" height="164" rx="28" fill="#FFFFFF" fill-opacity="0.62"/>
+    <!-- 顶层卡（主视觉） -->
+    <rect x="-144" y="0" width="196" height="164" rx="28" fill="#FFFFFF"/>
+
+    <!-- 封条 -->
+    <path d="M -116 0 h 140 a 28 28 0 0 1 28 28 v 18 h -196 v -18 a 28 28 0 0 1 28 -28 z" fill="#FFD9C6"/>
+
+    <!-- 火苗：实战 / 热度 -->
+    <g transform="translate(-48 14) scale(1.5)">
+      <path d="M 0 30 C 0 14, 12 7, 8 -8 C 20 -1, 28 9, 26 21 C 25 28, 19 33, 12 33 C 5 33, 0 33, 0 30 Z" fill="#E4572E"/>
+      <path d="M 13 30 C 13 21, 18 16, 15 9 C 21 14, 24 19, 22 25 C 21 30, 17 32, 13 30 Z" fill="#FFD9C6"/>
+    </g>
+
+    <!-- 技能条目 -->
+    <rect x="-120" y="72" width="148" height="17" rx="8.5" fill="#E4572E"/>
+    <rect x="-120" y="103" width="100" height="17" rx="8.5" fill="#E4572E" fill-opacity="0.40"/>
+    <rect x="-120" y="134" width="72" height="17" rx="8.5" fill="#E4572E" fill-opacity="0.40"/>
+  </g>
+
+  <!-- AI 火花 -->
+  <g fill="#FFFFFF">
+    <circle cx="398" cy="116" r="15"/>
+    <circle cx="436" cy="152" r="9"/>
+    <circle cx="360" cy="150" r="8"/>
+  </g>
+</svg>
