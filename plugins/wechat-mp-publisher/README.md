@@ -15,10 +15,25 @@
 
 ## 安装
 
+<details open>
+<summary><b>方式一：Codex 插件市场（推荐）</b></summary>
+
+```bash
+/plugin marketplace add cnanjie22/anxiansheng
+/plugin install wechat-mp-publisher
+```
+
+</details>
+
+<details>
+<summary><b>方式二：手动克隆</b></summary>
+
 ```bash
 git clone https://github.com/cnanjie22/anxiansheng.git
 cp -r anxiansheng/plugins/wechat-mp-publisher/skills/wechat-mp-publisher ~/.codex/skills/
 ```
+
+</details>
 
 **依赖**：`pip install requests`（发布/草稿同步需要；纯排版不需要联网）
 
@@ -72,7 +87,7 @@ python wechat_mp/pipeline.py mark-published
 ## 微信会剥离的属性（禁止使用）
 
 | 属性 | 后果 | 替代方案 |
-|---|---|---|
+| :--- | :--- | :--- |
 | `<ol>/<ul>/<li>` 的 list 语义 | 序号变裸文本、每项独占一段 | `<p>` + 自绘 marker |
 | inline-block 上的 `height` | badge 塌成 0 高 → 内容被挤到下一行 | 用 `padding` 撑高 |
 | `text-indent` 负值 | badge 里数字被挤出可视区 | badge 内重置 `text-indent:0` |
@@ -120,7 +135,7 @@ wechat-mp-publisher/
 ## API 权限说明
 
 | 接口 | 可用性 |
-|---|---|
+| :--- | :--- |
 | `draft/add` `draft/update` `draft/batchget` | ✅ 基础权限即可 |
 | `material/batch_upload` | ✅ 上传永久素材 |
 | `freepublish` / `datacube` / `menu` | ❌ 需账号开通对应权限，否则报 48001 |
