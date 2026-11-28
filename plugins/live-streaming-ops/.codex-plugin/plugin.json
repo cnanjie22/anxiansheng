@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "直播运营全流程技能：脚本策划、话术设计、数据复盘、互动策略、冷启动起号、B端招商直播。",
   "author": {
-    "name": "安先生",
-    "url": "https://github.com/cnanjie22"
+    "name": "安先生"
   },
   "skills": "./skills/",
   "interface": {
@@ -17,7 +16,6 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/cnanjie22/anxiansheng",
     "defaultPrompt": [
       "帮我写一场 60 分钟的直播脚本，用 $live-streaming-ops",
       "这是我昨晚的直播数据，帮我复盘问题出在哪",
