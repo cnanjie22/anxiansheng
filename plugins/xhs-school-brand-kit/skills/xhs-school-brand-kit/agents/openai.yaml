@@ -1,0 +1,8 @@
+interface:
+  display_name: "校企联合作战风格包"
+  short_description: "为校企联合项目做小红书视觉风格包、批量封面出图与合规自检"
+  brand_color: "#8C2B1E"
+  default_prompt: "Use $xhs-school-brand-kit to build a Xiaohongshu visual style kit, batch cover images, and compliance check for our school-enterprise joint account."
+
+policy:
+  allow_implicit_invocation: true
