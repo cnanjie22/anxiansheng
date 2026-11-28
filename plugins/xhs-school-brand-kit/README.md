@@ -20,17 +20,25 @@
 
 ## 安装
 
-```bash
-git clone https://github.com/cnanjie22/anxiansheng.git
-cp -r anxiansheng/plugins/xhs-school-brand-kit/skills/xhs-school-brand-kit ~/.codex/skills/
-```
-
-或用 Codex 插件市场：
+<details open>
+<summary><b>方式一：Codex 插件市场（推荐）</b></summary>
 
 ```bash
 /plugin marketplace add cnanjie22/anxiansheng
 /plugin install xhs-school-brand-kit
 ```
+
+</details>
+
+<details>
+<summary><b>方式二：手动克隆</b></summary>
+
+```bash
+git clone https://github.com/cnanjie22/anxiansheng.git
+cp -r anxiansheng/plugins/xhs-school-brand-kit/skills/xhs-school-brand-kit ~/.codex/skills/
+```
+
+</details>
 
 **依赖**：Python 3.8+ 与 `Pillow`（`pip install Pillow`）
 
@@ -49,7 +57,7 @@ from theme_example import THEME
 只改这些，模板逻辑不用动：
 
 | 参数 | 含义 |
-|---|---|
+| :--- | :--- |
 | `school` / `school_en` | 机构中文名 / 英文名 |
 | `college` / `partner` | 学院或企业方 |
 | `kicker` | 副标（如"产教融合实训基地"） |
@@ -64,7 +72,7 @@ from theme_example import THEME
 4 套模板，按内容选：
 
 | 模板 | 适合 |
-|---|---|
+| :--- | :--- |
 | `T1` | 竖排大字 + 侧栏，强视觉冲击 |
 | `T2` | 横版标题 + 徽章 + 倒计时感 |
 | `T3` | 标题 + 标签卡，适合清单/干货类 |
