@@ -1,0 +1,25 @@
+# 凭证（含 AppSecret，切勿提交）
+公众号API.txt
+*.txt.bak
+
+# 本地缓存与状态
+data/token_cache.json
+data/manual_stats.csv
+data/reports/
+
+# 内容产出物（正文与封面属作品，未定稿前不入库）
+strategy/articles/*.md
+strategy/articles/*.html
+strategy/covers/*.jpg
+strategy/covers/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 编辑器
+.vscode/
+.idea/
