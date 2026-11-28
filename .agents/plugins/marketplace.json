@@ -1,0 +1,44 @@
+{
+  "name": "anxiansheng",
+  "interface": {
+    "displayName": "开源技能集"
+  },
+  "plugins": [
+    {
+      "name": "live-streaming-ops",
+      "source": {
+        "source": "local",
+        "path": "./plugins/live-streaming-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    },
+    {
+      "name": "xhs-school-brand-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xhs-school-brand-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    },
+    {
+      "name": "wechat-mp-publisher",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wechat-mp-publisher"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
