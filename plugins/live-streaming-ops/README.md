@@ -26,7 +26,8 @@
 
 ## 安装
 
-### 方式一：Codex 插件市场（推荐）
+<details open>
+<summary><b>方式一：Codex 插件市场（推荐）</b></summary>
 
 ```bash
 # 添加市场源
@@ -36,7 +37,10 @@
 /plugin install live-streaming-ops
 ```
 
-### 方式二：直接克隆到技能目录
+</details>
+
+<details>
+<summary><b>方式二：直接克隆到技能目录</b></summary>
 
 本仓库是 monorepo，技能在 `plugins/live-streaming-ops/skills/live-streaming-ops/`：
 
@@ -44,6 +48,8 @@
 git clone https://github.com/cnanjie22/anxiansheng.git
 cp -r anxiansheng/plugins/live-streaming-ops/skills/live-streaming-ops ~/.codex/skills/
 ```
+
+</details>
 
 ### 方式三：手动拷贝
 
@@ -55,7 +61,8 @@ cp -r anxiansheng/plugins/live-streaming-ops/skills/live-streaming-ops ~/.codex/
 | Claude Code | `~/.claude/skills/` |
 | Cursor | `.claude/skills/`（Cursor 支持 skills） |
 
-### 方式四：从本地仓库开发
+<details>
+<summary><b>方式四：从本地仓库开发</b></summary>
 
 想改这个技能，直接克隆本仓库改：
 
@@ -66,6 +73,8 @@ python scripts/generate_script.py --help
 ```
 
 改完跑一遍 CI 校验（脚本冒烟测试 + frontmatter 检查）再提交 PR。
+
+</details>
 
 ---
 
@@ -187,4 +196,4 @@ live-streaming-ops/
 - 小红书视觉风格包（`xhs-school-brand-kit`）：批量封面出图 + 合规自检
 - 公众号发稿流水线（`wechat-mp-publisher`）：md → 微信 HTML 排版 + 草稿同步
 
-以上插件同在 `cnanjie22/anxiansheng` 市场源。
+以上插件同在一个 Codex 市场源里，一次添加全部可用。
