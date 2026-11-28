@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "小红书视觉风格包：对标拆解、主题配置、批量封面出图与合规自检。",
   "author": {
-    "name": "安先生",
-    "url": "https://github.com/cnanjie22"
+    "name": "安先生"
   },
   "skills": "./skills/",
   "interface": {
@@ -17,7 +16,6 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/cnanjie22/anxiansheng",
     "defaultPrompt": [
       "用 $xhs-school-brand-kit 帮我拆解这个小红书账号的视觉风格",
       "用 $xhs-school-brand-kit 批量生成小红书封面",
