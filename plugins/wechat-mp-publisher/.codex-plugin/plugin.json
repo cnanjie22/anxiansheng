@@ -1,0 +1,28 @@
+{
+  "name": "wechat-mp-publisher",
+  "version": "1.0.0",
+  "description": "微信公众号发文流水线：Markdown 转微信安全排版、封面配图、草稿箱同步与对标抓取。",
+  "author": {
+    "name": "安先生",
+    "url": "https://github.com/cnanjie22"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "公众号发文流水线",
+    "shortDescription": "md 转微信排版、封面配图、草稿同步与对标抓取",
+    "longDescription": "微信公众号内容生产流水线。核心解决微信编辑器会静默剥离 HTML/CSS 属性、导致本地预览正常而后台预览散架的问题——把踩过的坑固化成代码 token 与回归测试。包含 Markdown 转微信安全 HTML、封面与正文配图生成、草稿箱增量同步（原地更新，不重复建草稿）、对标账号排版参数抓取与字节级标题校验。",
+    "developerName": "安先生",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/cnanjie22/anxiansheng",
+    "defaultPrompt": [
+      "用 $wechat-mp-publisher 帮我把这篇 md 排成公众号能直接用的 HTML",
+      "用 $wechat-mp-publisher 检查这篇公众号文章排版哪里坏了",
+      "用 $wechat-mp-publisher 同步文章到草稿箱"
+    ],
+    "brandColor": "#1A7F5A"
+  }
+}
