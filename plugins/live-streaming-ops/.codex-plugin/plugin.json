@@ -1,0 +1,28 @@
+{
+  "name": "live-streaming-ops",
+  "version": "1.0.0",
+  "description": "直播运营全流程技能：脚本策划、话术设计、数据复盘、互动策略、冷启动起号、B端招商直播。",
+  "author": {
+    "name": "安先生",
+    "url": "https://github.com/cnanjie22"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "直播运营作战手册",
+    "shortDescription": "直播脚本、话术、数据复盘、互动策略与冷启动起号全流程",
+    "longDescription": "把直播运营实战经验固化为可执行技能。覆盖 60 分钟脚本结构、黄金 3 秒留人话术、三维度数据复盘、福袋互动公式、新号 30 分钟起号流程与 B 端招商直播。附带零依赖 Python 工具：脚本生成、预告文案、数据复盘报告、录播深度分析。",
+    "developerName": "安先生",
+    "category": "Marketing",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/cnanjie22/anxiansheng",
+    "defaultPrompt": [
+      "帮我写一场 60 分钟的直播脚本，用 $live-streaming-ops",
+      "这是我昨晚的直播数据，帮我复盘问题出在哪",
+      "我是新号粉丝很少，用 $live-streaming-ops 帮我做 30 天起号方案"
+    ],
+    "brandColor": "#E4572E"
+  }
+}
