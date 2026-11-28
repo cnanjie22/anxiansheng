@@ -1,0 +1,28 @@
+{
+  "name": "xhs-school-brand-kit",
+  "version": "1.0.0",
+  "description": "小红书视觉风格包：对标拆解、主题配置、批量封面出图与合规自检。",
+  "author": {
+    "name": "安先生",
+    "url": "https://github.com/cnanjie22"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "小红书视觉风格包",
+    "shortDescription": "小红书对标拆解、批量封面出图与合规自检",
+    "longDescription": "一套可迁移的小红书账号打法：对标账号拆解 → 定义视觉主题 → 写封面文案 → 批量出图 → 合规自检。引擎已通用化，换项目只需改配色与机构名。包含 Pillow 渲染引擎、主题配置模板与违禁词检查器。",
+    "developerName": "安先生",
+    "category": "Marketing",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/cnanjie22/anxiansheng",
+    "defaultPrompt": [
+      "用 $xhs-school-brand-kit 帮我拆解这个小红书账号的视觉风格",
+      "用 $xhs-school-brand-kit 批量生成小红书封面",
+      "用 $xhs-school-brand-kit 检查这段小红书文案有没有违规"
+    ],
+    "brandColor": "#8C2B1E"
+  }
+}
